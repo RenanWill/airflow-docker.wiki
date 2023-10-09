@@ -2,10 +2,9 @@
 
 ## Passo a passo para criação de um ambiente airflow no docker.
 
-1. Cria um repositório/pasta, ex: airflow-docker
-2. Crie no diretório as seguintes pastas (dags, logs, plugins, config)
+**1. Cria um repositório/pasta, ex: airflow-docker**
 
-* `mkdir ./dags ./logs ./plugins`
+**2. Clona o repositorio do git.**
 
 Ficando da sequinte forma a estrutura de pastas
 
@@ -16,23 +15,23 @@ Ficando da sequinte forma a estrutura de pastas
 * [Download Docker Desktop Application for Mac OS](https://hub.docker.com/editions/community/docker-ce-desktop-mac)
 * [Download Docker Desktop Application for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 
-3. Inicie o airflow no docker-compose
+**3. Inicie o airflow no docker-compose**
 
 * `docker-compose up airflow-init`
 * ` docker-compose up -d`
 
 ![image](https://github.com/RenanWill/airflow-docker/assets/33795987/3dac5397-443e-4bbd-919c-28e1b576c32a)
 
-4. Verifica os containes executando 
+**4. Verifica os containes executando**
 
 * `docker ps`
 
-5. Abre o navegador e acessa o endereço localhost:8080 
+**5. Abre o navegador e acessa o endereço localhost:8080**
 
 ![image](https://github.com/RenanWill/airflow-docker/assets/33795987/7d4bfae5-a55b-4ece-9646-82654006746d)
 
 
-6. Extra 
+**6. Extra**
 
 Add bibliotecas requirements.txt, executa o comando abaixo.
 
