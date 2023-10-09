@@ -8,6 +8,7 @@
 `mkdir ./dags ./logs ./plugins`
 
 Ficando da sequinte forma a estrutura de pastas
+
 ![image](https://github.com/RenanWill/airflow-docker/assets/33795987/10b72ffb-b314-4e59-83dc-4f5a4a6cff8c)
 
 
