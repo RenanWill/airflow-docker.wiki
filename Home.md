@@ -29,3 +29,8 @@ Ficando da sequinte forma a estrutura de pastas
 ![image](https://github.com/RenanWill/airflow-docker/assets/33795987/7d4bfae5-a55b-4ece-9646-82654006746d)
 
 
+6. Extra 
+
+6.1 add libs requirements.txt, executa o comando abaixo.
+
+`docker-compose up -d --no-dps --build airflow-webserver airflow-scheduler`
