@@ -18,7 +18,7 @@ Ficando da sequinte forma a estrutura de pastas
 
 3. Inicie o airflow no docker-compose
 
-`docker-compose up -d`
+`docker-compose up airflow-init`
 
 4. Verifica os containes executando 
 
