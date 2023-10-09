@@ -5,7 +5,7 @@
 1. Cria um repositório/pasta, ex: airflow-docker
 2. Crie no diretório as seguintes pastas (dags, logs, plugins, config)
 
-`mkdir ./dags ./logs ./plugins`
+* `mkdir ./dags ./logs ./plugins`
 
 Ficando da sequinte forma a estrutura de pastas
 
@@ -18,11 +18,14 @@ Ficando da sequinte forma a estrutura de pastas
 
 3. Inicie o airflow no docker-compose
 
-`docker-compose up airflow-init`
+* `docker-compose up airflow-init`
+* ` docker-compose up -d`
+
+![image](https://github.com/RenanWill/airflow-docker/assets/33795987/3dac5397-443e-4bbd-919c-28e1b576c32a)
 
 4. Verifica os containes executando 
 
-`docker ps`
+* `docker ps`
 
 5. Abre o navegador e acessa o endereço localhost:8080 
 
@@ -33,4 +36,4 @@ Ficando da sequinte forma a estrutura de pastas
 
 Add bibliotecas requirements.txt, executa o comando abaixo.
 
-`docker-compose up -d --no-dps --build airflow-webserver airflow-scheduler`
+* `docker-compose up -d --no-deps --build airflow-webserver airflow-scheduler`
