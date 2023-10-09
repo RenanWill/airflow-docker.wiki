@@ -1,8 +1,8 @@
 # Instalação airflow docker / *ambiente simples para testes*
 
-## Passo a passo para criação de um ambietneairflow no docker.
+## Passo a passo para criação de um ambiente airflow no docker.
 
-1. Cria um repositório, ex: airflow-docker
+1. Cria um repositório/pasta, ex: airflow-docker
 2. Crie no diretório as seguintes pastas (dags, logs, plugins, config)
 
 `mkdir ./dags ./logs ./plugins`
