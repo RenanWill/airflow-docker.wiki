@@ -31,6 +31,6 @@ Ficando da sequinte forma a estrutura de pastas
 
 6. Extra 
 
-6.1 add libs requirements.txt, executa o comando abaixo.
+Add bibliotecas requirements.txt, executa o comando abaixo.
 
 `docker-compose up -d --no-dps --build airflow-webserver airflow-scheduler`
